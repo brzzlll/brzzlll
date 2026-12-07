@@ -1,3 +1,5 @@
+# Todos los repositorios se movieron a Codeberg:
+# brrzl
 https://codeberg.org/brzzl
 https://codeberg.org/brzzl
 https://codeberg.org/brzzl
