@@ -1,2 +1,2 @@
 # Todos los repositorios se movieron a Codeberg:
-https://codeberg.org/brzzl
+# https://codeberg.org/brzzl
